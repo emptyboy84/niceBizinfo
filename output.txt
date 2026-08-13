@@ -1,0 +1,74 @@
+Sheets: ['기업 정보', '사용 사이트']
+Active Sheet: 기업 정보
+Total rows: 1048576
+
+--- Headers (Row 1) ---
+Col 0 (A): 작성자
+Col 1 (B): 비고
+Col 2 (C): 회사명
+Col 3 (D): 사업자번호
+Col 4 (E): 대표자
+Col 5 (F): 우편번호
+Col 6 (G): 주소
+Col 7 (H): 전화번호
+Col 8 (I): 팩스번호
+Col 9 (J): 홈페이지
+Col 10 (K): 이메일
+Col 11 (L): 형태
+Col 12 (M): 설립일자
+Col 13 (N): 창립일자
+Col 14 (O): 종업원수
+Col 15 (P): 업종코드1
+Col 16 (Q): 업종코드2
+Col 17 (R): 업종(NICE BizINFO(업종)참고
+Col 18 (S): 주생산품
+Col 19 (T): 주거래은행
+Col 20 (U): 주거래지점
+Col 21 (V): 그룹명
+Col 22 (W): 주식코드
+Col 23 (X): 사업자번호
+Col 24 (Y): 법인번호
+Col 25 (Z): 앞주
+Col 26 (AA): 상호명
+Col 27 (AB): 뒷주
+Col 28 (AC): 영문명
+Col 29 (AD): 구상호명
+Col 30 (AE): 결산월
+Col 31 (AF): 매출년도
+Col 32 (AG): 최근매출액
+Col 33 (AH): 순익년도
+Col 34 (AI): 최근순이익
+Col 35 (AJ): 영업익년도
+Col 36 (AK): 최근영업익
+Col 37 (AL): 자산년도
+Col 38 (AM): 최근자산총
+Col 39 (AN): 부채년도
+Col 40 (AO): 최근부채총
+Col 41 (AP): 자본총년도
+Col 42 (AQ): 최근자본총
+Col 43 (AR): 자본금년도
+Col 44 (AS): 최근자본금
+Col 45 (AT): 지역1
+Col 46 (AU): 지역2
+Col 47 (AV): 업종_대
+Col 48 (AW): 업종_중
+Col 49 (AX): 업종_소
+Col 50 (AY): 업종_11차 변경
+Col 51 (AZ): 코드
+Col 52 (BA): 응답자명
+Col 53 (BB): 응답자부서
+Col 54 (BC): 응답자직위
+Col 55 (BD): 응답자연락처
+Col 56 (BE): 응답자이메일
+Col 57 (BF): None
+
+--- Sample Rows (2 to 10) ---
+Row 2: ('정은미', None, '(사)대한산업보건협회 울산산업보건센터', 6108203800, '백헌기', 44774, '울산광역시 남구 두왕로64번길 5-14, 1층(선암동)', '052-275-6322', '052-275-6323', 'www.kiha21.or.kr', None, None, None, None, '122명', None, None, '보건업 및 사회복지서비스업', '방사선진단 및 병리검사 의원,그외 기타 보건업', None, None, None, None, 6108203800, '114621-0000445', None, None, None, None, None, '12월', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, '보건업 및 사회복지 서비스업', '보건업', '의원', None, None, '이승화', None, None, '010-5582-4599', None, None)
+Row 3: ('정은미', None, '대한산업안전협회 울산지회', 6108204454, '정준채', 44254, '울산광역시 북구 명촌21길 4-9, 1층', '052-267-1500', '0507-351-7022', '\twww.safety.or.kr', None, None, None, None, 27, None, None, '써비스', '안전관리수탁,안전교육,컨설팅,안전검사,기술지도,안전진단', None, None, None, None, 6108204454, '114621-0000140', None, None, None, None, None, '12월', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, '전문, 과학 및 기술 서비스업', '기타 전문, 과학 및 기술 서비스업', '그 외 기타 전문, 과학 및 기술 서비스업', None, None, '정부영', None, None, '010-5522-1655', None, None)
+Row 4: ('정은미', None, '주식회사 참이앤에스', 4498703412, '이경성', 44746, '울산광역시 남구 중앙로 27 (야음동 ) 4층', '052-223-7833', '0503-8379-3836', 'https://blog.naver.com', None, None, None, None, '5인 미만', None, None, '전문, 과학 및 기술 서비스업', '환경 관련 엔지니어링 서비스업', None, None, None, None, 4498703412, '230111-0409829', None, None, None, None, None, '12월', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, '전문,  과학 및 기술 서비스업', '건축 기술, 엔지니어링 및 기타 과학기술 서비스업', '건축 기술, 엔지니어링 및 관련 기술 서비스업', None, None, '이경성', None, None, '010-2549-6152', None, None)
+Row 5: ('정은미', None, '한국산업안전보건공단 울산지역본부', 6108205491, '전상헌', 44694, '울산광역시 남구 돋질로 146', '052-226-0515', '052-260-6997', None, None, None, None, None, '28명', None, None, '공공 행정, 국방 및 사회보장 행정', '기타 사회서비스 관리 행정', None, None, None, None, '6108205491', '114621-0000140', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, '공공 행정, 국방 및 사회보장 행정', '공공 행정, 국방 및 사회보장 행정', '사회 및 산업정책 행정', None, None, '정부영', None, None, '010-5522-1655', None, None)
+Row 6: ('정은미', None, '성심테크', 6200176989, '이성윤', 44905, '울산광역시 울주군 길천산업로 105-67', '\t052-297-7587', None, None, None, None, None, None, 11, None, None, '목재 도구 및 주방용 나무제품 제조업', '자동차검사구', None, None, None, None, '6200176989', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, '제조업', '기타 기계 및 장비 제조업', '특수 목적용 기계 제조업', None, None, '이서인', None, None, '010-4512-8520', None, None)
+Row 7: ('정은미', None, '동우에이치에스티㈜', 6208501310, '정수진', 44908, '울산광역시 울주군 상북면 양등농공길 83', '052-264-4594', None, None, None, None, None, None, 53, None, None, '금속 열처리업', None, None, None, None, None, '6208501310', '130111-0011063', None, None, None, None, None, '12월', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, '제조업', '기타 기계 및 장비 제조업', '일반 목적용 기계 제조업', None, None, '정대균', None, None, '010-4386-3872', None, None)
+Row 8: ('정은미', None, '대림성모병원', 7240400690, '김광태', 7442, '서울특별시 영등포구 시흥대로 657(대림동)', '02-829-9000', None, 'http://www.drh.co.kr', None, None, None, None, 355, None, None, '종합병원', None, None, None, None, None, '7240400690', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, '보건업 및 사회복지 서비스업', '보건업', '병원', None, None, '강미영', None, None, '010-6363-4872', None, None)
+Row 9: ('정은미', None, '김은경기능장요리학원', 7529000892, '김은경', 44532, '울산광역시 중구 젊음의2거리 27-0 (성남동) 4층', '052-244-1386', '052-245-1386', '\thttps://blog.naver.com/eduk다', None, None, None, None, 3, None, None, '기타 기술 및 직업훈련학원', '식음료품(바리스타,소믈리에)', None, None, None, None, '7529000892', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, '교육서비스업', '교육 서비스업', '기타 교육기관', None, None, '김은경', None, None, '010-4563-7171', None, None)
+Row 10: ('정은미', None, '굿윌치과병원(하단)', 6031333445, '허정욱', 49427, '부산광역시 사하구 낙동남로 1412(하단동, 경부빌딩 2F,3F,5F)', '051-852-8222', None, '\thd.egoodwill.co.kr', None, None, None, None, 137, None, None, '치과 병원', None, None, None, None, None, 6031333445, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, '보건업 및 사회복지 서비스업', '보건업', '병원', None, None, '박현주', None, None, '010-8549-8469', None, None)
